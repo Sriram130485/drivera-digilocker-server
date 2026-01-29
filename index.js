@@ -21,9 +21,8 @@ app.get("/api/digilocker/callback", (req, res) => {
   console.log("code:", code);
   console.log("state:", state);
 
-  res.redirect(
-    "https://www.driivera.buzz/digilocker-success?status=success"
-  );
+  res.redirect("https://www.driivera.buzz");
+
 });
 
 app.listen(PORT, () => {
